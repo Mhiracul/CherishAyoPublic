@@ -78,17 +78,6 @@ export default function Hero({ scrollTo }) {
           Reverend Cherish Ayo
         </h2>
 
-        <p className="hero-fade hero-delay-6 mt-7 text-[10px] font-semibold tracking-[0.18em] text-white/85 md:text-xs">
-          THURSDAY, 3RD DECEMBER 2026
-          <span className="px-2 text-champagne">·</span>
-          5:00 P.M.
-        </p>
-
-        <p className="hero-fade hero-delay-6 mt-4 flex items-center justify-center gap-2 text-xs text-white/75">
-          <MapPin size={15} />
-          The Meeting Point, Gudu, Abuja
-        </p>
-
         <button
           onClick={() => scrollTo("story")}
           className="hero-rise hero-delay-7 mt-10 inline-flex items-center gap-3 border border-champagne px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#f3dfae] transition duration-300 hover:bg-champagne hover:text-ink"

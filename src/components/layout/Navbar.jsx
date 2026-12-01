@@ -3,13 +3,12 @@ import { Menu, X, ArrowRight } from "lucide-react";
 const links = [
   ["The Story", "story"],
   ["The Love Story", "love-story"],
-  ["Celebration", "celebration"],
   ["40 Voices", "voices"],
   ["Wishes", "wishes"],
   ["A Gift of Love", "gift"],
 ];
 
-export default function Navbar({ menuOpen, setMenuOpen, scrollTo, openRSVP }) {
+export default function Navbar({ menuOpen, setMenuOpen, scrollTo }) {
   return (
     <header className="absolute inset-x-0 top-0 z-50 border-b border-white/10 bg-transparent px-5 py-5 md:px-10">
       <div className="mx-auto flex max-w-7xl items-center justify-between">
@@ -39,12 +38,6 @@ export default function Navbar({ menuOpen, setMenuOpen, scrollTo, openRSVP }) {
               {label}
             </button>
           ))}
-          <button
-            onClick={openRSVP}
-            className="flex items-center justify-center gap-2 bg-champagne px-5 py-3 text-xs font-bold tracking-wider text-ink transition hover:bg-[#ead7a8]"
-          >
-            RSVP <ArrowRight size={14} />
-          </button>
         </nav>
         <button
           className="text-white md:hidden"

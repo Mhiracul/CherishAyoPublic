@@ -119,11 +119,7 @@ function PublicWebsite() {
 
   return (
     <>
-      {screen === "video" && (
-        <VideoIntro onFinish={() => setScreen("welcome")} />
-      )}
-
-      {screen === "welcome" && <WelcomeScreen onEnter={enterExperience} />}
+      {screen === "video" && <VideoIntro onFinish={enterExperience} />}
 
       {screen === "homepage" && (
         <>
@@ -148,7 +144,7 @@ function PublicWebsite() {
             <VideoSection />
             <StorySection />
             <LoveStory />
-            <Celebration timeLeft={timeLeft} setActiveModal={setActiveModal} />
+            {/*   <Celebration timeLeft={timeLeft} setActiveModal={setActiveModal} /> */}
             <Participate setActiveModal={setActiveModal} scrollTo={scrollTo} />
             <Voices setActiveModal={setActiveModal} />
 
@@ -167,7 +163,7 @@ function PublicWebsite() {
             />
 
             <PrayerSection setActiveModal={setActiveModal} />
-            <RSVPSection setActiveModal={setActiveModal} />
+            {/* <RSVPSection setActiveModal={setActiveModal} /> */}
           </main>
 
           <Footer />
